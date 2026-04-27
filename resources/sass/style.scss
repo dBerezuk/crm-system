@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+//settings
+@import "settings/vars";
+@import "settings/fonts";
+@import "settings/global";
+
+//blocks
+@import "blocks/aside-menu";
+@import "blocks/top-info";
+@import "blocks/avatar-edit";
+
+//pages
+@import "./pages/panel/home";
+@import "./pages/panel/dashboar";
+@import "./pages/panel/customers";
+@import "./pages/panel/customer-edit";
+
+@import "./pages/auth/auth";

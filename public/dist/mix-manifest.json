@@ -1,0 +1,12 @@
+{
+    "/js/app.js": "/js/app.js",
+    "/js/panel/dashboard.js": "/js/panel/dashboard.js",
+    "/js/panel/customer.js": "/js/panel/customer.js",
+    "/js/panel/settings.js": "/js/panel/settings.js",
+    "/js/auth/auth.js": "/js/auth/auth.js",
+    "/js/auth/login.js": "/js/auth/login.js",
+    "/js/auth/registration.js": "/js/auth/registration.js",
+    "/js/auth/forgot-password.js": "/js/auth/forgot-password.js",
+    "/js/auth/reset-password.js": "/js/auth/reset-password.js",
+    "/css/style.css": "/css/style.css"
+}

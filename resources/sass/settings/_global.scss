@@ -1,0 +1,110 @@
+a {
+    @apply block;
+}
+
+input {
+    @apply bg-transparent w-full p-0 m-0 border-none font-sans text-sm text-white outline-none;
+}
+
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+ 
+input[type=number] {
+  -moz-appearance:textfield;
+}
+
+input::placeholder {
+    @apply font-sans text-sm text-gray-400;
+}
+
+button {
+    @apply block text-sm text-gray-300 cursor-pointer;
+}
+
+label,
+img {
+    @apply inline-block;
+}
+
+.logo {
+    @apply w-36 h-24 mx-auto block;
+
+    img {
+        @apply w-full h-full;
+    }
+}
+
+.title {
+    @apply text-4xl font-semibold;
+}
+
+.field {
+    & + & {
+        @apply mt-2.5;
+    }
+
+    &__box {
+        @apply relative;
+    }
+
+    &__error-icon {
+        @apply absolute top-1/2 right-2 text-red-600 -translate-y-1/2 transition-opacity duration-300 opacity-0 pointer-events-none;
+    }
+
+    &__error-icon--active{
+        @apply opacity-100;
+
+        & + input {
+            @apply pr-7 #{!important};
+        }
+    }
+
+    &__error-text{
+        @apply text-[11px] leading-3 text-red-600 mt-1 ml-1;
+    }
+}
+
+.form-default {
+    &--size {
+        & input {
+            @apply py-2.5 px-3.5 #{!important};
+        }
+
+        & .field__error-icon {
+            @apply right-2.5;
+        }
+
+        & .field__error-icon--active {
+            & + input {
+                @apply pr-9 #{!important};
+            }
+        }
+
+        & .field__error-text {
+            @apply text-xs;
+        }
+
+        //& input + input {
+        //    @apply mt-2.5 #{!important};
+        //}
+
+        & button {
+            @apply p-2.5 px-5 #{!important};
+        }
+    }
+
+    & input {
+        @apply bg-gray-900 border-1 border-slate-800 border-solid p-1.5 transition-[border-color] duration-300 hover:border-slate-700 focus:border-slate-700;
+    }
+
+    //& input + input {
+    //    @apply mt-2;
+    //}
+
+    & button {
+        @apply mt-5 bg-gray-900 border-1 border-slate-800 border-solid py-1.5 px-2.5 transition duration-300 hover:border-slate-700 hover:text-gray-100;
+    }
+}

@@ -1,0 +1,24 @@
+//customers
+.customers-table{
+    @apply w-full text-left;
+
+    &__top{
+        & th{
+            @apply text-gray-400 text-sm font-normal pb-3 px-5;
+        }
+    }
+    &__content{
+        & > tr{
+            @apply border-t-1 border-slate-800;
+        }
+        & td{
+            @apply py-3.5 px-5;
+        }
+        &-link{
+            @apply rounded-full inline-block border-1 border-slate-800;
+        }
+        &-logo{
+            @apply w-14 h-14 bg-white rounded-full object-cover;
+        }
+    }
+}

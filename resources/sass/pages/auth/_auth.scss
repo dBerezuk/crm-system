@@ -1,0 +1,20 @@
+//auth
+.auth {
+    @apply max-w-96 w-full bg-slate-900 border-1 border-slate-800 p-5;
+
+    & > h3 {
+        @apply text-2xl font-semibold mb-4 text-center;
+    }
+
+    & .auth__form > button {
+        @apply w-full;
+    }
+
+    &__link {
+        @apply mt-7 pt-2.5 border-t-1 border-slate-800 flex justify-between gap-x-5;
+
+        & > a {
+            @apply text-sm transition-colors duration-300 hover:text-accent;
+        }
+    }
+}

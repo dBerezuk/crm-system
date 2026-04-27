@@ -1,0 +1,126 @@
+//panel dashboar
+.dashboard {
+    @apply overflow-hidden;
+
+    &__columns {
+        @apply grid grid-cols-5 gap-x-5;
+    }
+
+    &__columns-title {
+        @apply text-center p-3;
+    }
+
+    &__columns-btn {
+        @apply my-3 mx-auto;
+
+        &--active>&--open {
+            @apply hidden;
+        }
+
+        &:not(&--active)>&--close {
+            @apply hidden;
+        }
+
+        & svg {
+            @apply transition-colors duration-300 hover:stroke-zinc-500;
+        }
+    }
+
+    &__columns-form {
+        animation: columnsForm .5s ease-in-out forwards;
+    }
+
+    &__columns-tasks {
+        @apply pb-44 h-full;
+    }
+
+    &__columns-task {
+        @apply bg-slate-900 border-1 border-slate-800 p-3 mb-5 cursor-move transition-[border-color] duration-300 hover:border-slate-700;
+
+        &>h2 {
+            @apply font-bold mb-1;
+        }
+
+        &price {
+            @apply text-sm text-gray-300;
+        }
+
+        &customer {
+            @apply text-sm my-3;
+        }
+
+        &>time {
+            @apply text-[11px] text-gray-400 italic;
+        }
+    }
+}
+
+.about-task {
+    @apply fixed top-0 bottom-0 left-0 right-0 bg-black/20 transition-opacity duration-300 opacity-0 pointer-events-none;
+
+    &--active {
+        @apply opacity-100 pointer-events-auto;
+
+        &>.about-task__content {
+            @apply translate-x-0;
+        }
+    }
+
+    &__content {
+        @apply relative bg-gray-900 border-l-1 border-slate-800 w-96 h-full ml-auto transition-transform duration-300 translate-x-full;
+    }
+
+    &__info {
+        @apply py-8 px-5 border-b-1 border-b-slate-800;
+
+        &-content {
+            @apply bg-slate-900 border-1 border-slate-800 py-3 px-3 pb-5;
+        }
+
+        &>h2 {
+            @apply text-2xl uppercase mb-3;
+        }
+
+        &-box+&-box {
+            @apply mt-2.5;
+        }
+
+        &-name {
+            @apply text-sm text-gray-400 mb-0.5;
+        }
+
+        &-status {
+            @apply text-sm font-medium border-1 border-slate-800 w-fit mt-1.5 py-1.5 px-2.5;
+        }
+    }
+
+    &__loading-box {
+        @apply absolute top-0 bottom-0 left-0 right-0 bg-black/50 flex justify-center items-center opacity-0 pointer-events-none transition-opacity duration-300;
+
+        &--active{
+            @apply opacity-100 pointer-events-auto;
+        }
+    }
+
+    &__loading {
+        @apply animate-spin;
+    }
+
+    &__comments {
+        @apply py-8 px-5;
+
+        &>.form-default>input {
+            @apply p-2;
+        }
+    }
+}
+
+@keyframes columnsForm {
+    from {
+        transform: translateY(-10px);
+    }
+
+    to {
+        transform: translateY(0);
+    }
+}

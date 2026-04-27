@@ -1,0 +1,16 @@
+//panel home
+.statistics{
+    &__items{
+        @apply grid grid-cols-4 gap-5;
+    }
+    &__items-item{
+        @apply bg-slate-900 border-1 border-slate-800 py-7 px-5 text-center transition-transform duration-300 ease-in-out hover:scale-110;
+
+        & h4{
+            @apply text-lg font-semibold mb-3;
+        }
+        & h6{
+            @apply text-3xl font-medium;
+        }
+    }
+}

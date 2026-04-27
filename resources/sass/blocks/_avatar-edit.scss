@@ -1,0 +1,10 @@
+.avatar-edit{
+    @apply mt-2.5 hover:text-accent;
+
+    & > img{
+        @apply w-14 h-14 bg-white rounded-full object-cover border-1 border-slate-800 ;
+    }
+    & > p{
+        @apply text-sm mt-1 transition-colors duration-300;
+    }
+}

@@ -1,0 +1,26 @@
+.top-info {
+    @apply flex justify-between items-center mb-12;
+
+    &__user {
+        @apply flex items-center gap-x-5 flex-shrink-0;
+
+        & img {
+            @apply w-12 h-12 bg-white rounded-full object-cover border-1 border-slate-800;
+        }
+    }
+
+    &__user-data {
+
+        & > h6 {
+            @apply text-sm font-semibold mb-1;
+
+            & > span {
+                @apply inline-block text-transparent bg-clip-text bg-gradient-to-r from-accent to-indigo-500 animate-scale;
+            }
+        }
+
+        & > p {
+            @apply text-xs text-red-400;
+        }
+    }
+}
